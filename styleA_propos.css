@@ -1,4 +1,4 @@
- 
+
 /* ==========================================================================
            1. STYLES DE BASE ET ARRIÈRE-PLAN
            ========================================================================== */
@@ -7,7 +7,7 @@
             padding: 0;
             box-sizing: border-box;
         }
- 
+
         body {
             background: #D8F3F8;
             color: #ffffff;
@@ -16,7 +16,7 @@
             display: flex;
             flex-direction: column;
         }
- 
+
         /* En-tête identique aux autres pages */
         header {
             background-color: rgba(6, 11, 17, 0.85);
@@ -26,14 +26,14 @@
             justify-content: space-between;
             align-items: center;
         }
- 
+
         .logo {
             font-weight: 800;
             font-size: 24px;
             letter-spacing: 3px;
             color: #5ca2df;
         }
- 
+
         nav a {
             margin-left: 30px;
             font-weight: 600;
@@ -42,13 +42,13 @@
             text-decoration: none;
             font-size: 14px;
         }
- 
+
         nav a.active {
             color: #ffffff;
             border-bottom: 2px solid #3b82f6;
             padding-bottom: 4px;
         }
- 
+
         .page-title {
             text-align: center;
             font-size: 14px;
@@ -57,7 +57,7 @@
             text-transform: uppercase;
             margin: 20px 0;
         }
- 
+
        
         .main-grid {
             display: grid;
@@ -69,7 +69,7 @@
             margin: 0 auto 40px auto;
             flex-grow: 1;
         }
- 
+
         /* Style commun à toutes les "cartes" / sections de la page */
         .about-card {
             background-color: rgb(45, 79, 97);
@@ -81,7 +81,7 @@
             flex-direction: column;
             gap: 15px;
         }
- 
+
         .card-title {
             font-size: 20px;
             font-weight: 600;
@@ -89,20 +89,20 @@
             border-bottom: 1px solid rgba(59, 130, 246, 0.2);
             padding-bottom: 8px;
         }
- 
+
         .card-text {
             color: #cbd5e1;
             font-size: 14px;
             line-height: 1.6;
         }
- 
+
         /* Structures internes spécifiques */
         .column-left, .column-right {
             display: flex;
             flex-direction: column;
             gap: 25px; /* Espace vertical entre les blocs empilés */
         }
- 
+
         /* Style des images intégrées */
         .card-img {
             width: 100%;
@@ -110,30 +110,30 @@
             object-fit: cover;
             max-height: 200px;
         }
- 
+
         .team-names-grid {
             display: grid;
             grid-template-columns: 1fr 1fr; /* Sépare les noms en deux colonnes */
             gap: 15px;
             margin: 15px 0;
         }
- 
+
         .member-info h4 {
             font-size: 15px;
             color: #ffffff;
         }
- 
+
         .member-info p {
             font-size: 12px;
             color: #94a3b8;
         }
- 
+
         .form-group {
             display: flex;
             flex-direction: column;
             gap: 5px;
         }
- 
+
         .form-group input, .form-group textarea {
             background-color: #0b131a;
             border: 1px solid rgba(59, 130, 246, 0.4);
@@ -143,7 +143,7 @@
             outline: none;
             font-size: 14px;
         }
- 
+
         .form-group button  {
             background-color: #2563eb;
             color: white;
@@ -154,9 +154,9 @@
             cursor: pointer;
             transition: background 0.2s;
         }
- 
+
         .submit-btn:hover { background-color: #1d4ed8; }
- 
+
         footer {
             background-color: #060b11;
             text-align: center;
@@ -165,31 +165,3 @@
             color: #64748b;
             border-top: 1px solid rgba(59, 130, 246, 0.1);
         }
- 
- 
-/* ===== VERSION MOBILE ===== */
-@media (max-width: 900px) {
-    .main-grid {
-        grid-template-columns: 1fr;
-    }
-}
- 
-@media (max-width: 768px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-        padding: 14px 4%;
-    }
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px 14px;
-    }
-    nav a {
-        margin: 0;
-    }
-    .team-names-grid {
-        grid-template-columns: 1fr;
-    }
-}
