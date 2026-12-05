@@ -1,120 +1,39 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Tech Avenir : PC portables, PC de bureau et accessoires informatiques. Commandez facilement par WhatsApp.">
-    <meta name="theme-color" content="#060b11">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Tech Avenir - À Propos">
-    <meta property="og:description" content="Tech Avenir : PC portables, PC de bureau et accessoires informatiques. Commandez facilement par WhatsApp.">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
-    <title>Tech Avenir - À Propos</title>
-    <link rel="stylesheet" href="styleA_propos.css">
-    
+  <meta charset="UTF-8">
+  <title>NOVA WEAR | À propos</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
- 
-    <header>
-        <div class="logo">TECH AVENIR</div>
-        <nav>
-            <a href="PAGE2.html">Accueil</a>
-            <a href="Boutique1.html">Boutique</a>
-            <a href="Configuration.html">Configurations</a>
-            <a href="Livraison.html">Livraison</a>
-            <a href="A_propos.html" class="active">À propos</a>
-            <a href="Configuration.html" class="nav-panier-link">🛒 <span id="compteur-panier">0</span></a>
-        </nav>
-    </header>
-<br>
-    
- 
-    <div class="main-grid">
- 
-        <div class="column-left">
-            <div class="about-card">
-                <h3 class="card-title">Notre Mission</h3>
-                <p class="card-text">
-                    Donner le pouvoir aux passionnés de technologie à travers des solutions sur mesure, performantes et durables. Nous repoussons les limites de l'assemblage informatique pour proposer des stations adaptées aux exigences de demain.
-                </p>
-            </div>
-            <div class="about-card">
-                <h3 class="card-title">Notre Atelier</h3>
-                <img loading="lazy" src="Atelier.jpg" alt="Notre Atelier" class="card-img">
-                <p class="card-text">Chaque machine est assemblée, testée et optimisée à la main par nos techniciens experts.</p>
-            </div>
-        </div>
- 
-        <div class="about-card">
-            <h3 class="card-title">L'Équipe</h3>
-            <img loading="lazy" src="fondateur.jpg" alt="Fondateurs" class="card-img">
-           
-            <div class="team-names-grid">
-                <div class="member-info">
-                    <h4>Pacifique</h4>
-                    <p>Co-fondateur / Architecte Système</p>
-                </div>
-                <div class="member-info">
-                    <h4>Tryphose</h4>
-                    <p>Co-fondateur / Architecte Système</p>
-                </div>
-                <div class="member-info">
-                    <h4>Plamedie</h4>
-                    <p>Co-fondateur / Innovation</p>
-                </div>
-                <div class="member-info">
-                    <h4>Déborah</h4>
-                    <p>Co-fondateur</p>
-                </div>
-            </div>
- 
-            <img loading="lazy" src="ASS.jpg" alt="L'équipe au travail" class="card-img">
-        </div>
- 
-        <div class="column-right">
-            <div class="about-card">
-                <h3 class="card-title">Nos Valeurs</h3>
-                <p class="card-text">
-                    <strong>Intégrité :</strong> La transparence totale sur nos composants et nos prix.<br>
-                    <strong>Innovation :</strong> Rester toujours à la pointe des nouvelles architectures matérielles.
-                </p>
-            </div>
- 
-            <div class="about-card">
-                <h3 class="card-title">Contact</h3>
-                <form class="form-group" id="formContact">
-                    <input type="text" id="contact-nom" placeholder="Nom" required>
-                    <input type="email" id="contact-email" placeholder="Email" required>
-                    <textarea id="contact-message" placeholder="Message" required></textarea>
-                    <button type="submit">Envoyer par WhatsApp</button>
-                </form>
- 
-                <p id="statut" style="display: none; color: #4ade80; font-weight: bold; margin-top: 10px;">
-                    ✓ WhatsApp s'ouvre : appuyez sur « Envoyer » pour transmettre votre message.
-                </p>
- 
-                <script>
-                    document.getElementById('formContact').addEventListener('submit', function (e) {
-                        e.preventDefault();
-                        const nom = document.getElementById('contact-nom').value.trim();
-                        const email = document.getElementById('contact-email').value.trim();
-                        const message = document.getElementById('contact-message').value.trim();
-                        const texte = "Message depuis le site Tech Avenir\n\nNom : " + nom +
-                                      "\nEmail : " + email + "\n\n" + message;
-                        window.open("https://wa.me/" + 243890140749 + "?text=" + encodeURIComponent(texte), "_blank");
-                        this.reset();
-                        document.getElementById('statut').style.display = 'block';
-                    });
-                </script>
-            </div>
-        </div>
- 
-    </div>
- 
-    <footer>
-        &copy; 2026 Tech Avenir - Tous droits réservés.
-    </footer>
- 
-    <script src="panier.js"></script>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">NOVA WEAR</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="panier.html">👜</a></li>
+        <li><a href="apropos.html" class="active">À propos</a></li>
+        <li><a href="contact.html">📞</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Notre Philosophie</h2>
+    <br>
+    <p>Fondée en 2026, <strong>NOVA WEAR</strong> est née d'une vision simple : créer des vêtements à la fois accessibles, confortables et stylés pour un usage quotidien.</p>
+    <br>
+    <p>Nous pensons que la mode n'a pas besoin d'être excessivement compliquée pour être remarquable. Chaque pièce de notre catalogue est pensée et choisie pour s'associer facilement avec le reste de votre garde-robe.</p>
+    <br>
+    <p>Merci de soutenir la culture du style simple et efficace !</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NOVA WEAR. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
