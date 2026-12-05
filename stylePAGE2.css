@@ -154,7 +154,7 @@
             justify-content: space-between;
             align-items: center;
             box-shadow: 0 4px 10px rgba(0,0,0,0.04);
-            height: 150px;
+            min-height: 150px;
             transition: transform 0.2s;
         }
  
