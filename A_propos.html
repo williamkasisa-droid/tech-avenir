@@ -1,39 +1,107 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>NOVA WEAR | À propos</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Avenir - À Propos</title>
+    <link rel="stylesheet" href="styleA propos.css">
+    
 </head>
 <body>
 
-  <header>
-    <nav>
-      <a href="index.html" class="logo">NOVA WEAR</a>
-      <ul class="nav-links">
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="boutique.html">Boutique</a></li>
-        <li><a href="panier.html">👜</a></li>
-        <li><a href="apropos.html" class="active">À propos</a></li>
-        <li><a href="contact.html">📞</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header>
+        <div class="logo">TECH AVENIR</div>
+        <nav>
+            <a href="PAGE2.html">Accueil</a>
+            <a href="Boutique1.html">Boutique</a>
+            <a href="Configuration.html">Configurations</a>
+            <a href="A propos.html" class="active">À propos</a>
+        </nav>
+    </header>
+<br>
+    
 
-  <main class="container">
-    <h2>Notre Philosophie</h2>
-    <br>
-    <p>Fondée en 2026, <strong>NOVA WEAR</strong> est née d'une vision simple : créer des vêtements à la fois accessibles, confortables et stylés pour un usage quotidien.</p>
-    <br>
-    <p>Nous pensons que la mode n'a pas besoin d'être excessivement compliquée pour être remarquable. Chaque pièce de notre catalogue est pensée et choisie pour s'associer facilement avec le reste de votre garde-robe.</p>
-    <br>
-    <p>Merci de soutenir la culture du style simple et efficace !</p>
-  </main>
+    <div class="main-grid">
 
-  <footer>
-    <p>&copy; 2026 NOVA WEAR. Tous droits réservés.</p>
-  </footer>
+        <div class="column-left">
+            <div class="about-card">
+                <h3 class="card-title">Notre Mission</h3>
+                <p class="card-text">
+                    Donner le pouvoir aux passionnés de technologie à travers des solutions sur mesure, performantes et durables. Nous repoussons les limites de l'assemblage informatique pour proposer des stations adaptées aux exigences de demain.
+                </p>
+            </div>
+            <div class="about-card">
+                <h3 class="card-title">Notre Atelier</h3>
+                <img src="Atelier.jpg" alt="Notre Atelier" class="card-img">
+                <p class="card-text">Chaque machine est assemblée, testée et optimisée à la main par nos techniciens experts.</p>
+            </div>
+        </div>
 
-  <script src="script.js"></script>
+        <div class="about-card">
+            <h3 class="card-title">L'Équipe</h3>
+            <img src="fondateur.jpg" alt="Fondateurs" class="card-img">
+           
+            <div class="team-names-grid">
+                <div class="member-info">
+                    <h4>pacifique</h4>
+                    <p>Co-fondateur / Architecte Système</p>
+                </div>
+                <div class="member-info">
+                    <h4>Tryphose</h4>
+                    <p>Co-fondateur / Architecte Système</p>
+                </div>
+                <div class="member-info">
+                    <h4>plamedie</h4>
+                    <p>Co-fondateur / Innovation</p>
+                </div>
+                <div class="member-info">
+                    <h4>Déborah</h4>
+                    <p>Co-fondateur</p>
+                </div>
+            </div>
+
+            <img src="ASS.jpg" alt="L'équipe au travail" class="card-img">
+        </div>
+
+        <div class="column-right">
+            <div class="about-card">
+                <h3 class="card-title">Nos Valeurs</h3>
+                <p class="card-text">
+                    <strong>Intégrité :</strong> La transparence totale sur nos composants et nos prix.<br>
+                    <strong>Innovation :</strong> Rester toujours à la pointe des nouvelles architectures matérielles.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3 class="card-title">Contact</h3>
+                <form class="form-group" on submit="event.preventDefault();">
+                    <input type="text" placeholder="Nom" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit">Envoyer</button>
+</form>
+
+<!-- Le message de succès, caché au départ -->
+<p id="statut" style="display: none; color: green; font-weight: bold;">
+    ✓ Votre message a été envoyé avec succès !
+</p>
+<script>
+    document.getElementById('monFormulaire').addEventListener('submit', function(e) {
+    e.preventDefault(); // Bloque le rechargement de la page
+    this.style.display = 'none'; // Cache le formulaire entier
+    document.getElementById('statut').style.display = 'block'; // Affiche le message de succès
+});
+</script>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Tech Avenir - Tous droits réservés.
+    </footer>
+    <script src="Panier.js"></script>
+
 </body>
 </html>
